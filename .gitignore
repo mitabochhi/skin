@@ -1,0 +1,19 @@
+# 数据与中间产物（不进 git）
+data/processed/
+data/raw/
+PH2Dataset/
+outputs/
+*.pth
+*.png
+*.jpg
+*.bmp
+.venv/
+__pycache__/
+*.pyc
+# 保留冻结的划分清单
+!data/splits/
+data/splits/*
+!data/splits/split.json
+progress_report/项目周报*.pptx
+progress_report/asset/
+.workbuddy/

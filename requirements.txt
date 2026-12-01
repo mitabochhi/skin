@@ -1,0 +1,17 @@
+# ---- 本项目直接依赖 ----
+# PyTorch 请按显卡单独安装（cu128 支持 RTX 50 系）：
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+# 若只用 CPU：
+#   pip install torch torchvision
+
+numpy>=1.26
+opencv-python>=4.9
+scikit-image>=0.22
+matplotlib>=3.8
+tqdm>=4.66
+
+# 第 3 步（U-Net 迁移微调）
+segmentation-models-pytorch>=0.4.0
+
+# 第 4 步（终端版 Demo）无额外依赖。Gradio 网页版已下线，需要时再启用：
+# gradio>=4.44

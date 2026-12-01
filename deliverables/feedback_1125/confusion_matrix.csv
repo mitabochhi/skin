@@ -1,0 +1,2 @@
+﻿threshold,TP,FP,FN,TN,Acc,Sens,Spec
+0.7,30,30,71,334,0.7828,0.297,0.9176
