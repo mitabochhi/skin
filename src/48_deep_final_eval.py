@@ -64,7 +64,8 @@ if __name__ == "__main__":
     streams = {}
     for k in ["full18", "crop50", "crop384", "crop224L", "full224L"]:
         streams[k] = (base_tr[f"oof_{k}"].values, base_va[f"p_{k}"].values)
-    for tag in ["convnext", "effnet", "effnetm", "convnexts", "crop224L_s2"]:
+    # convnexts 单流 val AUC 0.8282（最弱），纳入后 OOF acc 0.8468→0.8433 下降，按 OOF 选优规则排除
+    for tag in ["convnext", "effnet", "effnetm", "crop224L_s2"]:
         p_tr = OUT / f"oof_probs_{tag}.csv"; p_va = OUT / f"val_probs_{tag}.csv"
         if not (p_tr.exists() and p_va.exists()):
             print(f"  跳过缺失流 {tag}", flush=True)
