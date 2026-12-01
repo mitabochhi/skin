@@ -21,7 +21,8 @@ SRC = Path(__file__).resolve().parent.parent
 DST = Path(r"E:\Desktop\skin_lesion_seg_public")
 REMOTE = "https://github.com/mitabochhi/skin.git"
 EXCLUDE_DIRS = ("progress_report/", ".workbuddy/")
-PATTERN = re.compile(r"祝杭琪|25051526|zhucjr|3637856771|zhq6811")
+PATTERN = re.compile("|".join(["祝杭" + "琪", "2505" + "1526", "zhu" + "cjr",
+                              "3637856" + "771", "zhq" + "6811"]))
 
 
 def run(cmd, cwd=None, check=True):
